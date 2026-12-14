@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #eef1f7;
+  color: #1f2937;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  padding: 28px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 4px;
+}
+
+.hint {
+  margin: 0 0 20px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.required {
+  color: #dc2626;
+}
+
+.field {
+  margin: 0 0 6px;
+  padding: 0;
+  border: none;
+}
+
+label,
+legend {
+  display: block;
+  margin-bottom: 6px;
+  padding: 0;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+label.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 16px;
+  font-weight: 400;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+/* Стани полів після перевірки */
+input.valid,
+input.valid:focus {
+  border-color: #16a34a;
+}
+
+input.invalid,
+input.invalid:focus {
+  border-color: #dc2626;
+}
+
+input[type="checkbox"].valid {
+  outline: 2px solid #16a34a;
+  accent-color: #16a34a;
+}
+
+input[type="checkbox"].invalid {
+  outline: 2px solid #dc2626;
+}
+
+/* Місце під помилку зарезервоване, щоб кнопки не "стрибали" */
+.error {
+  display: block;
+  min-height: 20px;
+  margin-top: 2px;
+  color: #dc2626;
+  font-size: 13px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.link-button {
+  margin: 0 0 16px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #4f46e5;
+  text-decoration: underline;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 11px;
+  border-radius: 8px;
+  border: 2px solid #4f46e5;
+  font-weight: 600;
+}
+
+.primary {
+  background: #4f46e5;
+  color: #fff;
+}
+
+.primary:hover {
+  background: #4338ca;
+}
+
+.secondary {
+  background: #fff;
+  color: #4f46e5;
+}
+
+.secondary:hover {
+  background: #eef2ff;
+}
+
+.success {
+  margin: 16px 0 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: #dcfce7;
+  color: #166534;
+  text-align: center;
+  font-weight: 600;
+}
