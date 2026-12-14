@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реєстрація користувача</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Реєстрація</h1>
+    <p class="hint">Поля, позначені <span class="required">*</span>, обов'язкові.</p>
+
+    <form id="registrationForm" novalidate>
+      <div class="field">
+        <label for="name">Ім'я <span class="required">*</span></label>
+        <input type="text" id="name" name="name" autocomplete="given-name" aria-describedby="nameError" required>
+        <small class="error" id="nameError" aria-live="polite"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email <span class="required">*</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" required>
+        <small class="error" id="emailError" aria-live="polite"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">Пароль <span class="required">*</span></label>
+        <input type="password" id="password" name="password" autocomplete="new-password" aria-describedby="passwordError" required>
+        <small class="error" id="passwordError" aria-live="polite"></small>
+      </div>
+
+      <div class="field">
+        <label for="confirmPassword">Підтвердження пароля <span class="required">*</span></label>
+        <input type="password" id="confirmPassword" name="confirmPassword" autocomplete="new-password" aria-describedby="confirmPasswordError" required>
+        <small class="error" id="confirmPasswordError" aria-live="polite"></small>
+      </div>
+
+      <button type="button" id="togglePassword" class="link-button">Показати пароль</button>
+
+      <div class="field">
+        <label for="eventType">Тип події</label>
+        <select id="eventType" name="eventType">
+          <option value="conference">Конференція</option>
+          <option value="workshop">Майстер-клас</option>
+          <option value="webinar">Вебінар</option>
+        </select>
+      </div>
+
+      <fieldset class="field">
+        <legend>Формат участі</legend>
+        <label class="inline"><input type="radio" name="format" value="online" checked> Online</label>
+        <label class="inline"><input type="radio" name="format" value="offline"> Offline</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="about">Кілька слів про себе</label>
+        <textarea id="about" name="about" rows="3"></textarea>
+      </div>
+
+      <div class="field">
+        <label class="inline">
+          <input type="checkbox" id="terms" name="terms" aria-describedby="termsError" required>
+          Я погоджуюся з умовами <span class="required">*</span>
+        </label>
+        <small class="error" id="termsError" aria-live="polite"></small>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="primary">Надіслати</button>
+        <button type="button" id="clearButton" class="secondary">Очистити</button>
+      </div>
+
+      <p class="success" id="successMessage" role="status" hidden>Форму успішно заповнено!</p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
